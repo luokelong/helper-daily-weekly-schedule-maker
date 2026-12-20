@@ -1,0 +1,8 @@
+{
+  "name": "Helper Daily & Weekly Schedule Maker",
+  "description": "Create printable 100% vector daily routines and weekly chore schedules for domestic helpers, nannies, and housekeepers with custom Morning, Afternoon, and Evening blocks, rest days, and deep-clean rotations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
