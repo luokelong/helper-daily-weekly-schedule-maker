@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Helper Daily & Weekly Schedule Maker
 
 Create a clear, refrigerator-ready daily routine and weekly chore schedule for your domestic helper, nanny, or housekeeper in minutes—right from your browser. **Helper Daily & Weekly Schedule Maker** lets you customize **Morning**, **Afternoon**, and **Evening** time blocks, check off common household tasks (cooking, laundry, school drop-off and pick-up, pet care, cleaning, and baby or senior care), mark custom rest days across a 7-day grid, add a weekly deep-clean rotation, and download a crisp 100% vector PDF in **US Letter** or **A4**.
